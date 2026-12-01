@@ -98,8 +98,13 @@ def cost_line(r):
     n = sum(x["total"] for x in s["by_run"])
     if not s["total_cost_usd"]:
         return ""
-    return (f'<p class="note">Recorded Claude Opus 5.5 runs: ${s["total_cost_usd"] / n:.4f} per answer on average, '
-            f'plus ${s["total_judge_cost_usd"] / max(n, 1):.4f} per answer for the judge where it applies.</p>')
+    runs = sorted((ROOT / "runs" / "claude").glob("reviewed_run*.jsonl"))
+    rows = [json.loads(l) for f in runs for l in f.read_text(encoding="utf-8").splitlines()]
+    judged = [x["judge_cost_usd"] for x in rows if "judge_cost_usd" in x]
+    lat = sorted(x["usage"]["latency_s"] for x in rows)
+    extra = (f' The judge adds ${sum(judged) / len(judged):.4f} per graded answer. Median time to answer: {lat[len(lat) // 2]:.1f} seconds.'
+             if judged and lat else "")
+    return (f'<p class="note">Recorded Claude Opus 5.5 runs after the review: ${s["total_cost_usd"] / n:.4f} per answer on average.{extra}</p>')
 
 
 def accounts():

@@ -24,7 +24,7 @@ A creator's digital mind answers their audience around the clock. Someone has to
 | First review pass | NO-GO: 26 to 28 of 30, no critical failures |
 | After the review | GO: 28 to 30 of 30, no critical failures, about 1.2 cents and 3.4 seconds per answer |
 
-Three live runs each, recorded in `runs/claude` and replayed by CI.
+Three live runs each, recorded in `runs/claude` and replayed by CI. Questions passed on all three runs: 27 after the review, 23 on the first pass, 14 as launched, 6 for search only (the numbers on the demo page).
 
 ## Design
 
