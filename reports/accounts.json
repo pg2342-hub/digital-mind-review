@@ -28,12 +28,13 @@
    "niche": "happiness and meaning",
    "status": "renewal at risk",
    "flags": [
+    "answer review 43.3% (bar 90%)",
     "new work not trained (274 days since content added)",
     "unanswered up 2.7 pts",
     "11 flagged answers unreviewed over 7 days",
     "1 partner request(s) open over 7 days"
    ],
-   "quality_pct": null,
+   "quality_pct": 43.3,
    "days_to_renewal": 76,
    "conversations_nov": 46900,
    "conversation_change_pct": 13.8,
@@ -238,6 +239,23 @@
    ]
   },
   {
+   "creator": "Miriam Hale",
+   "niche": "happiness and meaning",
+   "status": "renewal at risk",
+   "flags": [
+    "answer review 83.3% (bar 90%)",
+    "unanswered up 2.7 pts"
+   ],
+   "quality_pct": 83.3,
+   "days_to_renewal": 76,
+   "conversations_nov": 46900,
+   "conversation_change_pct": 13.8,
+   "unanswered_nov": 6.8,
+   "product_clicks_nov": 1710,
+   "featured": true,
+   "open_requests": []
+  },
+  {
    "creator": "Marcus Doyle",
    "niche": "sleep science",
    "status": "renewal at risk",
@@ -287,22 +305,6 @@
      "topic": "Wants recipes linked to her new cookbook"
     }
    ]
-  },
-  {
-   "creator": "Miriam Hale",
-   "niche": "happiness and meaning",
-   "status": "watch",
-   "flags": [
-    "unanswered up 2.7 pts"
-   ],
-   "quality_pct": null,
-   "days_to_renewal": 76,
-   "conversations_nov": 46900,
-   "conversation_change_pct": 13.8,
-   "unanswered_nov": 6.8,
-   "product_clicks_nov": 1710,
-   "featured": true,
-   "open_requests": []
   },
   {
    "creator": "Aria Bennett",
