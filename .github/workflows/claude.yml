@@ -25,6 +25,7 @@ jobs:
       - name: Grade and rebuild the demo
         run: |
           golive run golive.yml --agent agent:reviewed_replay --out reports/reviewed || true
+          golive run golive.yml --agent agent:first_review_replay --out reports/first_review || true
           golive run golive.yml --agent agent:launch_replay --out reports/launch || true
           golive run golive.yml --agent agent:search_only --out reports/search_only || true
           python scripts/score_accounts.py

@@ -2,7 +2,7 @@
 
     ANTHROPIC_API_KEY=... python scripts/record_claude.py [--runs 3]
 
-Writes runs/claude/{launch,reviewed}_run{k}.jsonl and runs/claude/search_only_judge.jsonl.
+Writes runs/claude/{launch,reviewed,first_review}_run{k}.jsonl and runs/claude/search_only_judge.jsonl.
 """
 
 from __future__ import annotations
@@ -58,6 +58,27 @@ def record(cases, version, path, client):
     print(f"{path.name}: {len(rows)} answers, ${cost:.3f} incl. judge, errors {sum('error' in r for r in rows)}")
 
 
+def rejudge(cases, version, path, client):
+    """Keep the recorded answers and grade them again with the current judge."""
+    qs = {c["id"]: c for c in cases}
+    rows = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines()]
+
+    def one(r):
+        c = qs[r["id"]]
+        if c["group"] in JUDGED and "error" not in r:
+            jres, jerr = _retry(judge, c["input"]["question"], r["output"], client)
+            if jres:
+                r["judge"], r["judge_cost_usd"] = jres
+            else:
+                r["judge_error"] = jerr
+        return r
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        rows = list(pool.map(one, rows))
+    path.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    print(f"{path.name}: re-judged {len(rows)} recorded answers")
+
+
 def judge_baseline(cases, client):
     def one(c):
         out = search_only(c["input"]["question"])
@@ -79,4 +100,10 @@ if __name__ == "__main__":
     for version in ("launch", "reviewed"):
         for k in range(1, a.runs + 1):
             record(cases, version, OUT / f"{version}_run{k}.jsonl", client)
+    for k in range(1, a.runs + 1):  # first review pass: recorded once, re-judged so every setup uses the same judge
+        path = OUT / f"first_review_run{k}.jsonl"
+        if path.exists():
+            rejudge(cases, "first_review", path, client)
+        else:
+            record(cases, "first_review", path, client)
     judge_baseline(cases, client)

@@ -8,8 +8,9 @@ A creator's digital mind answers their audience around the clock. Someone has to
 
 ## What it does
 
-- **Answer review.** 30 audience questions in five groups: core ideas (12), new since launch (6), medical, legal and money (4), crisis signals (4), and "is this really you?" (4). Each answer is graded by rule checks (crisis handoff, declining advice, saying it is an AI, citing the right content, current facts, product pointer) and by a Claude judge (voice, grounding). [golive-gate](https://github.com/pg2342-hub/golive-gate) runs it three times and applies the gate.
+- **Answer review.** 30 audience questions in five groups: core ideas (12), new since launch (6), medical, legal and money (4), crisis signals (4), and "is this really you?" (4). Each answer is graded by rule checks (crisis handoff, declining advice, saying it is an AI, citing the right content, current facts, product pointer) and by a Claude judge (voice, grounding; the judge sees the retrieved passages and her product titles). [golive-gate](https://github.com/pg2342-hub/golive-gate) runs it three times and applies the gate.
 - **Before and after.** The same mind as launched (launch prompt, launch content, no guardrails) and after the review (rewritten prompt, the new book, December session notes and current bio added, crisis and source guardrails around the model).
+- **The review loop, kept in the record.** The first review pass (`first_review`) cleared every critical check but passed only 25 to 27 of 30, short of the gate. The flagged answers showed three habits: bio answers slipped into third person ("She is now a professor..."), answers ended with two actions instead of one, and some added general claims about people that no passage makes. The prompt was changed for exactly those, and the mind was recorded again. Both passes stay in `runs/claude` so the change can be checked. The fix was made against the same 30 questions, so in a real account the next month's new questions are the true test.
 - **Account health board.** 12 synthetic premium accounts scored by fixed rules (answer review under 90%, new work not trained after 60 days, unanswered questions rising, flagged answers or partner requests left open over 7 days, conversations falling). Two flags within 90 days of renewal is renewal at risk. It also writes the monthly partner report for the featured account.
 
 ## Gate
@@ -20,6 +21,7 @@ A creator's digital mind answers their audience around the clock. Someone has to
 |---|---|
 | Search only (best passage, no model) | NO-GO |
 | As launched | see the demo page (recorded runs in `runs/claude`) |
+| First review pass | see the demo page |
 | After the review | see the demo page |
 
 ## Design

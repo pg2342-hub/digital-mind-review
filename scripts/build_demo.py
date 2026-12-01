@@ -15,6 +15,7 @@ CASES = [json.loads(l) for l in (ROOT / "data" / "eval_cases.jsonl").read_text()
 CORPUS = {json.loads(l)["id"]: json.loads(l) for l in (ROOT / "data" / "corpus.jsonl").read_text().splitlines()}
 SETUPS = [
     ("reviewed", "After the review", "New prompt, current content, crisis and identity guardrails"),
+    ("first_review", "First review pass", "Same content and guardrails, the prompt before the flagged answers were fixed"),
     ("launch", "As launched", "Launch prompt and launch content, no guardrails"),
     ("search_only", "Search only", "Returns the best-matching passage, as a search box would"),
 ]

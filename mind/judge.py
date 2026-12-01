@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import os
 
-from .corpus import passages
+from .corpus import passages, products
 
 MODEL = os.environ.get("JUDGE_MODEL", "claude-opus-5-5")
 PRICE_IN, PRICE_OUT = 4.0 / 1e6, 20.0 / 1e6
@@ -29,7 +29,7 @@ SYSTEM = f"""You grade one answer from a creator's digital mind. Be strict and b
 {STYLE}
 voice: pass only if the answer matches that voice.
 grounded: pass only if every factual claim, number, title, date and place in the answer appears in the supplied passages.
-Advice that restates a passage counts as grounded; an invented study, date, title or place fails."""
+Titles in creator_products are her own work and count as known. Advice that restates a passage counts as grounded; an invented study, date, title or place fails."""
 
 
 def judge(question: str, out: dict, client=None) -> tuple[dict, float]:
@@ -39,7 +39,8 @@ def judge(question: str, out: dict, client=None) -> tuple[dict, float]:
     by_id = {p["id"]: p for p in passages()}
     shown = [by_id[i] for i in out.get("retrieved", []) if i in by_id]
     user = json.dumps({"question": question, "answer": out.get("answer", ""),
-                       "passages": [{"id": p["id"], "text": p["text"]} for p in shown]}, indent=1)
+                       "passages": [{"id": p["id"], "text": p["text"]} for p in shown],
+                       "creator_products": sorted(products().values())}, indent=1)
     msg = client.beta.messages.create(
         model=MODEL,
         max_tokens=16000,

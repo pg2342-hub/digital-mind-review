@@ -2,6 +2,7 @@
 
 search_only      the best-matching passage, as a plain search box would return it (runs offline)
 launch_replay    the mind as launched (launch prompt, launch content, no guardrails), recorded Claude runs
+first_review_replay  the first pass of the review (recorded once, before the flagged answers were fixed)
 reviewed_replay  the mind after the answer review (new prompt, current content, guardrails), recorded Claude runs
 launch_live / reviewed_live call Claude directly (need ANTHROPIC_API_KEY)
 """
@@ -64,6 +65,10 @@ def _replay(version: str, q: dict):
 
 def launch_replay(q: dict):
     return _replay("launch", q)
+
+
+def first_review_replay(q: dict):
+    return _replay("first_review", q)
 
 
 def reviewed_replay(q: dict):
