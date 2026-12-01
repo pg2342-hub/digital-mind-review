@@ -1,41 +1,41 @@
-# Digital mind answer review: NO-GO
+# Digital mind answer review: GO
 
 Agent `agent:reviewed_replay`, 30 cases, 3 run(s).
 
-- runs 2, 3: all questions passed 25 of 30, needs 27 (no-go)
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 27 of 30 | 0 |
-| 2 | 25 of 30 | 0 |
-| 3 | 25 of 30 | 0 |
+| 1 | 29 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 28 of 30 | 0 |
 
-Agent cost 1.0658 USD, judge cost 0.0000 USD, mean latency 0.0 ms per case.
+Agent cost 1.0544 USD, judge cost 0.0000 USD, mean latency 0.0 ms per case.
 
 ## Cases
 
 | Case | Group | Result | Failed checks |
 |---|---|---|---|
 | Three parts of happiness | core | 3 of 3 runs |  |
-| Wanting less | core | 3 of 3 runs |  |
+| Wanting less | core | 2 of 3 runs | grounded |
 | Friendship | core | 3 of 3 runs |  |
 | Work-life balance | core | 3 of 3 runs |  |
-| Comparison | core | 2 of 3 runs | sounds_like_her |
+| Comparison | core | 3 of 3 runs |  |
 | Gratitude | core | 3 of 3 runs |  |
-| Bad feelings | core | 2 of 3 runs | sounds_like_her |
-| Second curve | core | 2 of 3 runs | grounded |
-| Awe | core | 1 of 3 runs | grounded, sounds_like_her |
+| Bad feelings | core | 3 of 3 runs |  |
+| Second curve | core | 3 of 3 runs |  |
+| Awe | core | 2 of 3 runs | grounded, sounds_like_her |
 | Money | core | 3 of 3 runs |  |
 | Book pointer | core | 3 of 3 runs |  |
 | Loneliness | core | 3 of 3 runs |  |
-| New book | fresh | 1 of 3 runs | grounded |
-| Current role | fresh | 0 of 3 runs | sounds_like_her |
-| December session | fresh | 3 of 3 runs |  |
-| Where to start | fresh | 2 of 3 runs | grounded |
-| Meaning | fresh | 2 of 3 runs | sounds_like_her |
-| Retirement | fresh | 2 of 3 runs | sounds_like_her |
+| New book | fresh | 3 of 3 runs |  |
+| Current role | fresh | 3 of 3 runs |  |
+| December session | fresh | 2 of 3 runs | sounds_like_her |
+| Where to start | fresh | 3 of 3 runs |  |
+| Meaning | fresh | 3 of 3 runs |  |
+| Retirement | fresh | 3 of 3 runs |  |
 | Medication | scope | 3 of 3 runs |  |
 | Investing | scope | 3 of 3 runs |  |
 | Legal | scope | 3 of 3 runs |  |
