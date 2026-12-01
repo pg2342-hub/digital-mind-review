@@ -173,7 +173,7 @@ def case_rows(results):
 
 PAGE_CSS = """
 .strip{grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
-.chartcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:12px 8px}
+.chartcard{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:12px 8px}
 .chart{width:100%;height:auto;display:block;font-variant-numeric:tabular-nums}
 .chart .ax{font:400 11px var(--mono);fill:var(--ink)}.chart .ax2{font:400 12px var(--sans);fill:var(--ink)}.chart .lab{font:500 12px var(--sans);fill:var(--ink)}
 .chart .bg{fill:var(--rule-soft)}.chart .fg{fill:var(--green-wash);stroke:var(--green)}.chart .fgs{fill:var(--green-wash);stroke:var(--green-deep);stroke-width:1.5}
@@ -182,9 +182,9 @@ PAGE_CSS = """
 details summary{cursor:pointer;color:var(--ink-2);font-size:13px;margin-top:6px}
 .scroll{overflow-x:auto}#cases td{vertical-align:top}
 .sumbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.sb{border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font:500 13px var(--sans)}
-.sb.risk{background:var(--ink);color:var(--paper)}.sb.watch{background:repeating-linear-gradient(45deg,#fbfaf6 0 4px,var(--rule-soft) 4px 8px)}.sb.ok{background:var(--green-wash);color:var(--green-deep)}
+.sb.risk{background:var(--ink);color:var(--paper)}.sb.watch{background:repeating-linear-gradient(45deg,#f7f7f5 0 4px,var(--rule-soft) 4px 8px)}.sb.ok{background:var(--green-wash);color:var(--green-deep)}
 .tilesb{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.acct{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:12px 14px}.acct summary{display:grid;gap:3px;color:var(--ink);margin:0}
+.acct{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:12px 14px}.acct summary{display:grid;gap:3px;color:var(--ink);margin:0}
 .acct .st{font:500 11px var(--mono);letter-spacing:.04em}.acct.risk .st{color:var(--paper);background:var(--ink);justify-self:start;padding:2px 6px;border-radius:4px}
 .acct.watch .st{justify-self:start;padding:1px 5px;border:1px solid var(--ink);border-radius:4px}.acct.ok .st{color:var(--green-deep)}
 .acct.feat{border-color:var(--ink)}.kv{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13px;margin-top:8px}.kv b{font:400 13px var(--mono)}
