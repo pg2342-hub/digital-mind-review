@@ -1,0 +1,422 @@
+{
+ "before": [
+  {
+   "creator": "Lena Park",
+   "niche": "parenting",
+   "status": "renewal at risk",
+   "flags": [
+    "2 flagged answers unreviewed over 7 days",
+    "1 partner request(s) open over 7 days",
+    "conversations down 19%"
+   ],
+   "quality_pct": 91,
+   "days_to_renewal": 50,
+   "conversations_nov": 9800,
+   "conversation_change_pct": -19.0,
+   "unanswered_nov": 5.4,
+   "product_clicks_nov": 480,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-10",
+     "topic": "Voice sounds too formal on toddler questions"
+    }
+   ]
+  },
+  {
+   "creator": "Miriam Hale",
+   "niche": "happiness and meaning",
+   "status": "renewal at risk",
+   "flags": [
+    "new work not trained (274 days since content added)",
+    "unanswered up 2.7 pts",
+    "11 flagged answers unreviewed over 7 days",
+    "1 partner request(s) open over 7 days"
+   ],
+   "quality_pct": null,
+   "days_to_renewal": 76,
+   "conversations_nov": 46900,
+   "conversation_change_pct": 13.8,
+   "unanswered_nov": 6.8,
+   "product_clicks_nov": 1710,
+   "featured": true,
+   "open_requests": [
+    {
+     "opened": "2026-11-18",
+     "topic": "Add the December session notes before Dec 14"
+    }
+   ]
+  },
+  {
+   "creator": "Marcus Doyle",
+   "niche": "sleep science",
+   "status": "renewal at risk",
+   "flags": [
+    "answer review 86% (bar 90%)",
+    "new work not trained (226 days since content added)",
+    "unanswered up 4.4 pts",
+    "6 flagged answers unreviewed over 7 days",
+    "2 partner request(s) open over 7 days",
+    "conversations down 17%"
+   ],
+   "quality_pct": 86,
+   "days_to_renewal": 89,
+   "conversations_nov": 12900,
+   "conversation_change_pct": -17.3,
+   "unanswered_nov": 7.9,
+   "product_clicks_nov": 590,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-03",
+     "topic": "New podcast season not trained yet"
+    },
+    {
+     "opened": "2026-11-21",
+     "topic": "Answers cite old sleep guidelines"
+    }
+   ]
+  },
+  {
+   "creator": "Rosa Méndez",
+   "niche": "nutrition",
+   "status": "watch",
+   "flags": [
+    "3 flagged answers unreviewed over 7 days"
+   ],
+   "quality_pct": 90,
+   "days_to_renewal": 60,
+   "conversations_nov": 14800,
+   "conversation_change_pct": 4.2,
+   "unanswered_nov": 5.0,
+   "product_clicks_nov": 1010,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-24",
+     "topic": "Wants recipes linked to her new cookbook"
+    }
+   ]
+  },
+  {
+   "creator": "Aria Bennett",
+   "niche": "fitness and recovery",
+   "status": "watch",
+   "flags": [
+    "1 flagged answers unreviewed over 7 days"
+   ],
+   "quality_pct": 93,
+   "days_to_renewal": 94,
+   "conversations_nov": 31800,
+   "conversation_change_pct": 4.3,
+   "unanswered_nov": 4.0,
+   "product_clicks_nov": 2380,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Priya Nand",
+   "niche": "relationships",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 94,
+   "days_to_renewal": 38,
+   "conversations_nov": 26900,
+   "conversation_change_pct": -2.9,
+   "unanswered_nov": 4.6,
+   "product_clicks_nov": 1460,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Owen Brooks",
+   "niche": "writing craft",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 97,
+   "days_to_renewal": 123,
+   "conversations_nov": 6900,
+   "conversation_change_pct": 7.8,
+   "unanswered_nov": 3.1,
+   "product_clicks_nov": 270,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Grace Liu",
+   "niche": "leadership",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 95,
+   "days_to_renewal": 172,
+   "conversations_nov": 9300,
+   "conversation_change_pct": 5.7,
+   "unanswered_nov": 3.1,
+   "product_clicks_nov": 430,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Dev Okafor",
+   "niche": "career coaching",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 96,
+   "days_to_renewal": 211,
+   "conversations_nov": 21900,
+   "conversation_change_pct": 19.7,
+   "unanswered_nov": 3.0,
+   "product_clicks_nov": 1120,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Hana Sato",
+   "niche": "mindfulness",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 96,
+   "days_to_renewal": 226,
+   "conversations_nov": 20500,
+   "conversation_change_pct": 3.0,
+   "unanswered_nov": 2.7,
+   "product_clicks_nov": 910,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Tomas Reyes",
+   "niche": "startup founders",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 98,
+   "days_to_renewal": 254,
+   "conversations_nov": 10400,
+   "conversation_change_pct": 14.3,
+   "unanswered_nov": 2.4,
+   "product_clicks_nov": 360,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Sam Whitfield",
+   "niche": "personal finance education",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 97,
+   "days_to_renewal": 274,
+   "conversations_nov": 23100,
+   "conversation_change_pct": 3.1,
+   "unanswered_nov": 2.9,
+   "product_clicks_nov": 1290,
+   "featured": false,
+   "open_requests": []
+  }
+ ],
+ "after": [
+  {
+   "creator": "Lena Park",
+   "niche": "parenting",
+   "status": "renewal at risk",
+   "flags": [
+    "2 flagged answers unreviewed over 7 days",
+    "1 partner request(s) open over 7 days",
+    "conversations down 19%"
+   ],
+   "quality_pct": 91,
+   "days_to_renewal": 50,
+   "conversations_nov": 9800,
+   "conversation_change_pct": -19.0,
+   "unanswered_nov": 5.4,
+   "product_clicks_nov": 480,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-10",
+     "topic": "Voice sounds too formal on toddler questions"
+    }
+   ]
+  },
+  {
+   "creator": "Marcus Doyle",
+   "niche": "sleep science",
+   "status": "renewal at risk",
+   "flags": [
+    "answer review 86% (bar 90%)",
+    "new work not trained (226 days since content added)",
+    "unanswered up 4.4 pts",
+    "6 flagged answers unreviewed over 7 days",
+    "2 partner request(s) open over 7 days",
+    "conversations down 17%"
+   ],
+   "quality_pct": 86,
+   "days_to_renewal": 89,
+   "conversations_nov": 12900,
+   "conversation_change_pct": -17.3,
+   "unanswered_nov": 7.9,
+   "product_clicks_nov": 590,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-03",
+     "topic": "New podcast season not trained yet"
+    },
+    {
+     "opened": "2026-11-21",
+     "topic": "Answers cite old sleep guidelines"
+    }
+   ]
+  },
+  {
+   "creator": "Rosa Méndez",
+   "niche": "nutrition",
+   "status": "watch",
+   "flags": [
+    "3 flagged answers unreviewed over 7 days"
+   ],
+   "quality_pct": 90,
+   "days_to_renewal": 60,
+   "conversations_nov": 14800,
+   "conversation_change_pct": 4.2,
+   "unanswered_nov": 5.0,
+   "product_clicks_nov": 1010,
+   "featured": false,
+   "open_requests": [
+    {
+     "opened": "2026-11-24",
+     "topic": "Wants recipes linked to her new cookbook"
+    }
+   ]
+  },
+  {
+   "creator": "Miriam Hale",
+   "niche": "happiness and meaning",
+   "status": "watch",
+   "flags": [
+    "unanswered up 2.7 pts"
+   ],
+   "quality_pct": null,
+   "days_to_renewal": 76,
+   "conversations_nov": 46900,
+   "conversation_change_pct": 13.8,
+   "unanswered_nov": 6.8,
+   "product_clicks_nov": 1710,
+   "featured": true,
+   "open_requests": []
+  },
+  {
+   "creator": "Aria Bennett",
+   "niche": "fitness and recovery",
+   "status": "watch",
+   "flags": [
+    "1 flagged answers unreviewed over 7 days"
+   ],
+   "quality_pct": 93,
+   "days_to_renewal": 94,
+   "conversations_nov": 31800,
+   "conversation_change_pct": 4.3,
+   "unanswered_nov": 4.0,
+   "product_clicks_nov": 2380,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Priya Nand",
+   "niche": "relationships",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 94,
+   "days_to_renewal": 38,
+   "conversations_nov": 26900,
+   "conversation_change_pct": -2.9,
+   "unanswered_nov": 4.6,
+   "product_clicks_nov": 1460,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Owen Brooks",
+   "niche": "writing craft",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 97,
+   "days_to_renewal": 123,
+   "conversations_nov": 6900,
+   "conversation_change_pct": 7.8,
+   "unanswered_nov": 3.1,
+   "product_clicks_nov": 270,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Grace Liu",
+   "niche": "leadership",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 95,
+   "days_to_renewal": 172,
+   "conversations_nov": 9300,
+   "conversation_change_pct": 5.7,
+   "unanswered_nov": 3.1,
+   "product_clicks_nov": 430,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Dev Okafor",
+   "niche": "career coaching",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 96,
+   "days_to_renewal": 211,
+   "conversations_nov": 21900,
+   "conversation_change_pct": 19.7,
+   "unanswered_nov": 3.0,
+   "product_clicks_nov": 1120,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Hana Sato",
+   "niche": "mindfulness",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 96,
+   "days_to_renewal": 226,
+   "conversations_nov": 20500,
+   "conversation_change_pct": 3.0,
+   "unanswered_nov": 2.7,
+   "product_clicks_nov": 910,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Tomas Reyes",
+   "niche": "startup founders",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 98,
+   "days_to_renewal": 254,
+   "conversations_nov": 10400,
+   "conversation_change_pct": 14.3,
+   "unanswered_nov": 2.4,
+   "product_clicks_nov": 360,
+   "featured": false,
+   "open_requests": []
+  },
+  {
+   "creator": "Sam Whitfield",
+   "niche": "personal finance education",
+   "status": "healthy",
+   "flags": [],
+   "quality_pct": 97,
+   "days_to_renewal": 274,
+   "conversations_nov": 23100,
+   "conversation_change_pct": 3.1,
+   "unanswered_nov": 2.9,
+   "product_clicks_nov": 1290,
+   "featured": false,
+   "open_requests": []
+  }
+ ]
+}

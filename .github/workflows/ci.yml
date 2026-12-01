@@ -1,0 +1,20 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Search-only baseline (expected NO-GO)
+        run: golive run golive.yml --agent agent:search_only --out reports/search_only || true
+      - name: Gate on the recorded runs of the reviewed mind (must be GO)
+        if: hashFiles('runs/claude/reviewed_run3.jsonl') != ''
+        run: golive run golive.yml --agent agent:reviewed_replay --out reports/reviewed

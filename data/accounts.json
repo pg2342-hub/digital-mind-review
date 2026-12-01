@@ -1,0 +1,314 @@
+[
+ {
+  "creator": "Miriam Hale",
+  "niche": "happiness and meaning",
+  "renewal": "2027-02-15",
+  "conversations": {
+   "2026-10": 41200,
+   "2026-11": 46900
+  },
+  "unanswered_pct": {
+   "2026-10": 4.1,
+   "2026-11": 6.8
+  },
+  "flagged_answers_nov": 38,
+  "flagged_unreviewed_over_7d": 11,
+  "product_clicks": {
+   "2026-10": 1880,
+   "2026-11": 1710
+  },
+  "content_last_added": "2026-03-02",
+  "new_release_since": true,
+  "open_requests": [
+   {
+    "opened": "2026-11-18",
+    "topic": "Add the December session notes before Dec 14"
+   }
+  ],
+  "review_pass_pct": null,
+  "featured": true
+ },
+ {
+  "creator": "Dev Okafor",
+  "niche": "career coaching",
+  "renewal": "2027-06-30",
+  "conversations": {
+   "2026-10": 18300,
+   "2026-11": 21900
+  },
+  "unanswered_pct": {
+   "2026-10": 3.2,
+   "2026-11": 3.0
+  },
+  "flagged_answers_nov": 9,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 940,
+   "2026-11": 1120
+  },
+  "content_last_added": "2026-11-20",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 96,
+  "featured": false
+ },
+ {
+  "creator": "Lena Park",
+  "niche": "parenting",
+  "renewal": "2027-01-20",
+  "conversations": {
+   "2026-10": 12100,
+   "2026-11": 9800
+  },
+  "unanswered_pct": {
+   "2026-10": 5.0,
+   "2026-11": 5.4
+  },
+  "flagged_answers_nov": 14,
+  "flagged_unreviewed_over_7d": 2,
+  "product_clicks": {
+   "2026-10": 610,
+   "2026-11": 480
+  },
+  "content_last_added": "2026-07-14",
+  "new_release_since": false,
+  "open_requests": [
+   {
+    "opened": "2026-11-10",
+    "topic": "Voice sounds too formal on toddler questions"
+   }
+  ],
+  "review_pass_pct": 91,
+  "featured": false
+ },
+ {
+  "creator": "Sam Whitfield",
+  "niche": "personal finance education",
+  "renewal": "2027-09-01",
+  "conversations": {
+   "2026-10": 22400,
+   "2026-11": 23100
+  },
+  "unanswered_pct": {
+   "2026-10": 2.8,
+   "2026-11": 2.9
+  },
+  "flagged_answers_nov": 21,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 1310,
+   "2026-11": 1290
+  },
+  "content_last_added": "2026-10-30",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 97,
+  "featured": false
+ },
+ {
+  "creator": "Aria Bennett",
+  "niche": "fitness and recovery",
+  "renewal": "2027-03-05",
+  "conversations": {
+   "2026-10": 30500,
+   "2026-11": 31800
+  },
+  "unanswered_pct": {
+   "2026-10": 3.9,
+   "2026-11": 4.0
+  },
+  "flagged_answers_nov": 17,
+  "flagged_unreviewed_over_7d": 1,
+  "product_clicks": {
+   "2026-10": 2210,
+   "2026-11": 2380
+  },
+  "content_last_added": "2026-11-02",
+  "new_release_since": true,
+  "open_requests": [],
+  "review_pass_pct": 93,
+  "featured": false
+ },
+ {
+  "creator": "Tomas Reyes",
+  "niche": "startup founders",
+  "renewal": "2027-08-12",
+  "conversations": {
+   "2026-10": 9100,
+   "2026-11": 10400
+  },
+  "unanswered_pct": {
+   "2026-10": 2.1,
+   "2026-11": 2.4
+  },
+  "flagged_answers_nov": 3,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 330,
+   "2026-11": 360
+  },
+  "content_last_added": "2026-11-25",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 98,
+  "featured": false
+ },
+ {
+  "creator": "Priya Nand",
+  "niche": "relationships",
+  "renewal": "2027-01-08",
+  "conversations": {
+   "2026-10": 27700,
+   "2026-11": 26900
+  },
+  "unanswered_pct": {
+   "2026-10": 4.4,
+   "2026-11": 4.6
+  },
+  "flagged_answers_nov": 25,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 1490,
+   "2026-11": 1460
+  },
+  "content_last_added": "2026-09-12",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 94,
+  "featured": false
+ },
+ {
+  "creator": "Grace Liu",
+  "niche": "leadership",
+  "renewal": "2027-05-22",
+  "conversations": {
+   "2026-10": 8800,
+   "2026-11": 9300
+  },
+  "unanswered_pct": {
+   "2026-10": 3.0,
+   "2026-11": 3.1
+  },
+  "flagged_answers_nov": 4,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 410,
+   "2026-11": 430
+  },
+  "content_last_added": "2026-10-01",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 95,
+  "featured": false
+ },
+ {
+  "creator": "Marcus Doyle",
+  "niche": "sleep science",
+  "renewal": "2027-02-28",
+  "conversations": {
+   "2026-10": 15600,
+   "2026-11": 12900
+  },
+  "unanswered_pct": {
+   "2026-10": 3.5,
+   "2026-11": 7.9
+  },
+  "flagged_answers_nov": 19,
+  "flagged_unreviewed_over_7d": 6,
+  "product_clicks": {
+   "2026-10": 720,
+   "2026-11": 590
+  },
+  "content_last_added": "2026-04-19",
+  "new_release_since": true,
+  "open_requests": [
+   {
+    "opened": "2026-11-03",
+    "topic": "New podcast season not trained yet"
+   },
+   {
+    "opened": "2026-11-21",
+    "topic": "Answers cite old sleep guidelines"
+   }
+  ],
+  "review_pass_pct": 86,
+  "featured": false
+ },
+ {
+  "creator": "Hana Sato",
+  "niche": "mindfulness",
+  "renewal": "2027-07-15",
+  "conversations": {
+   "2026-10": 19900,
+   "2026-11": 20500
+  },
+  "unanswered_pct": {
+   "2026-10": 2.6,
+   "2026-11": 2.7
+  },
+  "flagged_answers_nov": 8,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 880,
+   "2026-11": 910
+  },
+  "content_last_added": "2026-11-11",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 96,
+  "featured": false
+ },
+ {
+  "creator": "Owen Brooks",
+  "niche": "writing craft",
+  "renewal": "2027-04-03",
+  "conversations": {
+   "2026-10": 6400,
+   "2026-11": 6900
+  },
+  "unanswered_pct": {
+   "2026-10": 3.3,
+   "2026-11": 3.1
+  },
+  "flagged_answers_nov": 2,
+  "flagged_unreviewed_over_7d": 0,
+  "product_clicks": {
+   "2026-10": 250,
+   "2026-11": 270
+  },
+  "content_last_added": "2026-10-22",
+  "new_release_since": false,
+  "open_requests": [],
+  "review_pass_pct": 97,
+  "featured": false
+ },
+ {
+  "creator": "Rosa Méndez",
+  "niche": "nutrition",
+  "renewal": "2027-01-30",
+  "conversations": {
+   "2026-10": 14200,
+   "2026-11": 14800
+  },
+  "unanswered_pct": {
+   "2026-10": 4.8,
+   "2026-11": 5.0
+  },
+  "flagged_answers_nov": 22,
+  "flagged_unreviewed_over_7d": 3,
+  "product_clicks": {
+   "2026-10": 990,
+   "2026-11": 1010
+  },
+  "content_last_added": "2026-08-08",
+  "new_release_since": false,
+  "open_requests": [
+   {
+    "opened": "2026-11-24",
+    "topic": "Wants recipes linked to her new cookbook"
+   }
+  ],
+  "review_pass_pct": 90,
+  "featured": false
+ }
+]
